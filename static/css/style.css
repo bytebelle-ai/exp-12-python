@@ -1,0 +1,59 @@
+/* Reset some default spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page background */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff9cc; /* light grey */
+    color: #222;
+    line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #1e1e1e;   /* dark grey/black */
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 17px;
+}
+
+.navbar a:hover {
+    color: #00a1ff; /* light blue for hover (not purple) */
+}
+
+/* Page container */
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.07);
+}
+
+/* Page headings */
+h1 {
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #1e1e1e;
+    color: white;
+    margin-top: 40px;
+}
